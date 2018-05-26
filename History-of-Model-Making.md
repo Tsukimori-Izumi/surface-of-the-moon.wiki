@@ -5,9 +5,9 @@
 *Cubism Modeler
 
 # サンプルモデルをゲットする
-~~http://library.live2d.com/
-ここで落とした。~~
-やっぱ使うのやめた
+~~http://library.live2d.com/~~　サンプルライブラリだと無料版では使えないモデルもあるのでやめた
+http://sites.cybernoids.jp/cubism2/beginner-tutorial
+ここで落とした。
 
 # 画像をパーツに分解する　-準備って言葉は嫌い-
 Cubism Modelerには、以下のパーツが想定されている。
@@ -28,5 +28,11 @@ Cubism Modelerには、以下のパーツが想定されている。
 * 体
 * 背景
 * 下絵
+
+これに画像を分解する
+
+# 画像のトレース
+Inkscapeを使った。
+
 
  Cubism SDKって便利そう
